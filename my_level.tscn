@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://c380tspvnq6eq"]
+
+[ext_resource type="Texture2D" uid="uid://byod1pmpb3yj1" path="res://icon.svg" id="1_qpi13"]
+
+[node name="MyLevel" type="Node2D" unique_id=1450316957]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1962038510]
+position = Vector2(420, 215)
+scale = Vector2(0.09375, 1)
+texture = ExtResource("1_qpi13")
+
+[node name="Sprite2D7" type="Sprite2D" parent="." unique_id=1929220115]
+position = Vector2(458.99997, 328)
+rotation = -0.6445102
+scale = Vector2(0.09375, 1)
+texture = ExtResource("1_qpi13")
+
+[node name="Sprite2D9" type="Sprite2D" parent="." unique_id=1883001284]
+position = Vector2(460.43018, 102.4316)
+rotation = 0.6440265
+scale = Vector2(0.09375, 1.089262)
+texture = ExtResource("1_qpi13")
+
+[node name="Sprite2D8" type="Sprite2D" parent="." unique_id=1698996044]
+position = Vector2(539, 328)
+rotation = -0.6445102
+scale = Vector2(0.09375, 1)
+texture = ExtResource("1_qpi13")
+
+[node name="Sprite2D10" type="Sprite2D" parent="." unique_id=1128909111]
+position = Vector2(541, 101)
+rotation = -0.6445102
+scale = Vector2(0.09375, 1.0487556)
+texture = ExtResource("1_qpi13")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=291702289]
+position = Vector2(500, 215)
+scale = Vector2(0.09375, 1)
+texture = ExtResource("1_qpi13")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=276758379]
+position = Vector2(580, 215)
+scale = Vector2(0.09375, 1)
+texture = ExtResource("1_qpi13")
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=294218970]
+position = Vector2(420, 442)
+scale = Vector2(0.09375, 1)
+texture = ExtResource("1_qpi13")
+
+[node name="Sprite2D13" type="Sprite2D" parent="." unique_id=1677464537]
+position = Vector2(439.46707, 357.53287)
+rotation = 0.7853982
+scale = Vector2(0.09375, 0.48397353)
+texture = ExtResource("1_qpi13")
+
+[node name="Sprite2D14" type="Sprite2D" parent="." unique_id=586577869]
+position = Vector2(557, 294.00003)
+rotation = 0.7853982
+scale = Vector2(0.09375, 0.48397353)
+texture = ExtResource("1_qpi13")
+
+[node name="Sprite2D5" type="Sprite2D" parent="." unique_id=1469830171]
+position = Vector2(500, 442)
+scale = Vector2(0.09375, 1)
+texture = ExtResource("1_qpi13")
+
+[node name="Sprite2D6" type="Sprite2D" parent="." unique_id=1471361716]
+position = Vector2(580, 442)
+scale = Vector2(0.09375, 1)
+texture = ExtResource("1_qpi13")
+
+[node name="Sprite2D11" type="Sprite2D" parent="." unique_id=149592218]
+position = Vector2(539.6926, 553.3508)
+rotation = -2.497566
+scale = Vector2(0.09375, 1.089262)
+texture = ExtResource("1_qpi13")
+
+[node name="Sprite2D12" type="Sprite2D" parent="." unique_id=1737771174]
+position = Vector2(459.12274, 554.78235)
+rotation = 2.4970827
+scale = Vector2(0.09375, 1.0487556)
+texture = ExtResource("1_qpi13")
